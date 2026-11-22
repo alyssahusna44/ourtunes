@@ -63,4 +63,5 @@ Releases follow semantic versioning and are tagged in Git (for example `v0.0.1`)
 
 ## License
 
-No license has been chosen yet, so all rights are reserved for now.
+MIT License
+Copyright (c) 2026 Alyssa Husna binti Jamarizan
